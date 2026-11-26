@@ -1,0 +1,20 @@
+# ANSYS Workbench / Fluent working files
+*_files/
+*.wbpj
+*.wbpz
+*.cas
+*.dat
+*.cas.h5
+*.dat.h5
+*.trn
+*.bak
+*.lock
+.flwb_report_files/
+cleanup-fluent-*
+
+# Office temp files
+~$*
+
+# OS
+.DS_Store
+Thumbs.db

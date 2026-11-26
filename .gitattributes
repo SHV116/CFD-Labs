@@ -1,0 +1,5 @@
+# Simulation data and inputs, not source code
+*.msh  linguist-detectable=false
+*.prof linguist-detectable=false
+*.xy   linguist-detectable=false
+*.txt  linguist-detectable=false
