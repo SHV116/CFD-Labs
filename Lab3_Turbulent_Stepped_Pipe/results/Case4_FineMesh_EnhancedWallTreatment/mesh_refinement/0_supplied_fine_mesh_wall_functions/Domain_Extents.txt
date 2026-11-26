@@ -1,0 +1,12 @@
+ Domain Extents:
+   x-coordinate: min (m) = -7.620000e-02, max (m) = 1.828800e+00
+   y-coordinate: min (m) = 0.000000e+00, max (m) = 7.620000e-02
+ Volume statistics:
+   minimum volume (m3): 4.962053e-08
+   maximum volume (m3): 4.889982e-05
+     total volume (m3): 3.373153e-02
+   minimum 2d volume (m3): 6.333918e-07
+   maximum 2d volume (m3): 1.428612e-04
+ Face area statistics:
+   minimum face area (m2): 2.304458e-04
+   maximum face area (m2): 5.728954e-02

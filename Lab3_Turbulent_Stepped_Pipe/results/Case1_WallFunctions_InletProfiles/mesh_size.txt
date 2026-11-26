@@ -1,0 +1,6 @@
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0     3430     7124     3695            4
+
+ 1 cell zone, 8 face zones.

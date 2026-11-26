@@ -1,0 +1,4 @@
+           Area-Weighted Average
+              Velocity Magnitude                [m/s]
+-------------------------------- --------------------
+                  velocity_inlet            4.9782374

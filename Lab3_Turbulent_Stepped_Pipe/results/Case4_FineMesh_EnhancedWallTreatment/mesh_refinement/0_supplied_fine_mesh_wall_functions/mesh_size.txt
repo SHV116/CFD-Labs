@@ -1,0 +1,24 @@
+>> 4 Active Partitions:
+    P   Cells I-Cells Cell Ratio   Faces I-Faces Face Ratio Neighbors Load  Ext Cells
+    0    2316     110      0.047    4733     122      0.026         3    1        112
+    1    2280      97      0.043    4660     101      0.022         2    1         98
+    2    2286     102      0.045    4674     107      0.023         3    1        103
+    3    2318      83      0.036    4755      94      0.020         2    1         83
+
+   ----------------------------------------------------------------------
+   Collective Partition Statistics:        Minimum   Maximum   Total     
+   ----------------------------------------------------------------------
+   Cell count                              2280      2318      9200      
+   Mean cell count deviation               -0.9%     0.8%      
+   Partition boundary cell count           83        110       392       
+   Partition boundary cell count ratio     3.6%      4.7%      4.3%      
+
+   Face count                              4660      4755      18610     
+   Mean face count deviation               -1.0%     1.1%      
+   Partition boundary face count           94        122       212       
+   Partition boundary face count ratio     2.0%      2.6%      1.1%      
+
+   Partition neighbor count                2         3         
+   ----------------------------------------------------------------------
+   Partition Method                        Metis                                
+   Stored Partition Count                  4

@@ -1,0 +1,5 @@
+ Grid size [    original |     adapted |      change ]
+     cells [       9,932 |      11,393 |      +1,461 ]
+
+Level    Cells    Faces    Nodes   Partitions
+    0    11393    23370    11978            4

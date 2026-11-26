@@ -1,0 +1,9 @@
+           Area-Weighted Average
+    Turbulent Kinetic Energy (k)            [m^2/s^2]
+-------------------------------- --------------------
+                  velocity_inlet          0.060202063
+
+           Area-Weighted Average
+Turbulent Dissipation Rate (Epsilon)            [m^2/s^3]
+-------------------------------- --------------------
+                  velocity_inlet           0.44742597

@@ -1,0 +1,4 @@
+           Area-Weighted Average
+              Velocity Magnitude                [m/s]
+-------------------------------- --------------------
+                 pressure_outlet            1.3142559

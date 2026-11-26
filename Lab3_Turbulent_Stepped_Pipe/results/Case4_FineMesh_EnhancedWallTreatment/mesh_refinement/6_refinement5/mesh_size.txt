@@ -1,0 +1,2 @@
+ Grid size [    original |     adapted |      change ]
+     cells [      20,135 |      31,763 |     +11,628 ]
