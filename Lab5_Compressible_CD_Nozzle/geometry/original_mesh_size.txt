@@ -1,0 +1,2 @@
+Level    Cells    Faces    Nodes   Partitions
+    0     6000    12170     6171            1
